@@ -49,6 +49,10 @@ The `Dataset` sheet has 9 columns: Customer_ID, Customer_Name, Region, Product_C
 - CUST015 is the highest-value customer
 - Sales and profit have a strong relationship (R Square ≈ 0.60), and every extra 1 of sales adds about 0.35 of profit
 
+## Video Explanation
+
+[Watch the project explanation video](PASTE_YOUR_DRIVE_LINK_HERE)
+
 ## Tools Used
 
 - Microsoft Excel
